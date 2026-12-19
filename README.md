@@ -4,6 +4,23 @@ A responsive multi-page restaurant and food ordering website built with HTML, CS
 
 **Live Demo:** [https://foodify-fawn.vercel.app](https://foodify-fawn.vercel.app)
 
+## Screenshots
+
+### Home Page
+![Foodify Home Page](assets/screenshots/home.png)
+
+### Menu Page
+![Foodify Menu Page](assets/screenshots/menu.png)
+
+### About Page
+![Foodify About Page](assets/screenshots/about.png)
+
+### Contact Page
+![Foodify Contact Page](assets/screenshots/contact.png)
+
+### Cart Page
+![Foodify Cart Page](assets/screenshots/cart.png)
+
 ## Features
 
 - **Home Page (`index.html`)** — Hero banner, key highlights, popular dishes, special offer section (`FOOD20`), customer reviews, and newsletter signup.
